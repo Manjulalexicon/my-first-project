@@ -1,17 +1,21 @@
 package org.example;
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
-    static void main() {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        IO.println(String.format("Hello and welcome!"));
+    public static void main(String[] args) {
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            IO.println("i = " + i);
-        }
+        // 1. Create a String with your first name
+        String firstName = "Manjula";
+        System.out.println(firstName);
+
+        // 2. Create two Strings (first name and last name)
+        String lastName = "Natarajan";
+        System.out.println(firstName + " " + lastName);
+
+        // 3. Create two decimal variables and calculate their sum
+        double num1 = 10.5;
+        double num2 = 5.25;
+        double result = num1 + num2;
+
+        System.out.println("Result: " + result);
     }
 }
